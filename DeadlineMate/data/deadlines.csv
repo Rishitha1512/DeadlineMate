@@ -1,0 +1,19 @@
+title,subject,due_date,hours_needed,priority
+Database Design,DBMS,2026-12-18,8,High
+RAG Implementation,AI Engineering,2026-12-17,10,High
+React Dashboard,Full Stack Development,2026-12-21,6,Medium
+Python Data Analysis,Data Engineering,2026-12-23,5,Medium
+Software Testing,Software Engineering,2026-12-19,4,Low
+Machine Learning Report,Artificial Intelligence,2026-12-20,7,High
+Operating Systems Assignment,Operating Systems,2026-12-22,5,Medium
+API Development,Backend Development,2026-12-25,8,High
+Cloud Computing Lab,Cloud Computing,2026-12-27,3,Low
+Database Normalisation,DBMS,2026-12-16,4,High
+Streamlit Application,AI Engineering,2026-12-29,6,Medium
+Data Visualisation,Data Engineering,2026-12-30,5,Low
+Authentication Module,Full Stack Development,2027-01-02,9,High
+System Design Report,Software Engineering,2027-01-05,7,Medium
+Neural Network Implementation,Artificial Intelligence,2027-01-08,12,High
+Linux Shell Scripting,Operating Systems,2027-01-10,3,Low
+Docker Deployment,Cloud Computing,2027-01-12,5,Medium
+Final Project Documentation,Software Engineering,2027-01-15,8,High
